@@ -44,10 +44,7 @@ the `log-analyzer-demo` folder.
 
 In the VS Code file explorer:
 
-1. Open `src/App.jsx`
-2. Select all (`Ctrl+A` / `Cmd+A`) and delete
-3. Paste in the full contents of `log-pattern-analyzer-poc.jsx`
-4. Save (`Ctrl+S` / `Cmd+S`)
+1. update `src/App.jsx` with the application logic
 
 ## 4. Confirm the entry point
 
@@ -110,5 +107,9 @@ None of these are required to run the POC — they're conveniences.
 
 Open it in StackBlitz.
 https://stackblitz.com/github/YOUR_USERNAME/log-analyzer-demo
+
+I have deployed in vercel.
+https://log-analyzer-demo.vercel.app/
+
 
 
